@@ -1,6 +1,3 @@
-# PX4 Toolchain Installation
-
-
 ## Basic Toolchain
 
 > Do **NOT** use the convenience Bash scripts provided on the website
