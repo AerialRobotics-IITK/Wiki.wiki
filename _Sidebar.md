@@ -1,4 +1,7 @@
 * [Home](https://github.com/AerialRobotics-IITK/Wiki/wiki)
+* [Setup Your Computer](https://github.com/AerialRobotics-IITK/Wiki/wiki/Setup-Your-Computer)
+  * [Ubuntu Install](https://github.com/AerialRobotics-IITK/Wiki/wiki/Ubuntu_install)
+  * [Basic Linux Setup](https://github.com/AerialRobotics-IITK/Wiki/wiki/Basic_Linux_setup)
 * [Toolchain Installation](https://github.com/AerialRobotics-IITK/Wiki/wiki/PX4-Toolchain-Installation)
 * [Resources](https://github.com/AerialRobotics-IITK/Wiki/wiki/Resources)
   * [Lectures](https://github.com/AerialRobotics-IITK/Wiki/wiki/Lecture-Slides)
