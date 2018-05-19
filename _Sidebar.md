@@ -3,6 +3,8 @@
   * [Ubuntu Install](https://github.com/AerialRobotics-IITK/Wiki/wiki/Ubuntu_install)
   * [Basic Linux Setup](https://github.com/AerialRobotics-IITK/Wiki/wiki/Basic_Linux_setup)
 * [Toolchain Installation](https://github.com/AerialRobotics-IITK/Wiki/wiki/PX4-Toolchain-Installation)
+* [PX4]
+  * [Enable-manual-control-in-offboard-mode](https://github.com/AerialRobotics-IITK/Wiki/wiki/Enable-manual-control-in-offboard-mode-%5BPX4%5D)
 * [Resources](https://github.com/AerialRobotics-IITK/Wiki/wiki/Resources)
   * [Lectures](https://github.com/AerialRobotics-IITK/Wiki/wiki/Lecture-Slides)
   * [References](https://github.com/AerialRobotics-IITK/Wiki/wiki/References)
