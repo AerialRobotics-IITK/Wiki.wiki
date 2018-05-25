@@ -4,6 +4,11 @@
   * [Ubuntu Install](https://github.com/AerialRobotics-IITK/Wiki/wiki/Ubuntu_install)
   * [Basic Linux Setup](https://github.com/AerialRobotics-IITK/Wiki/wiki/Basic_Linux_setup)
 * [Toolchain Installation](https://github.com/AerialRobotics-IITK/Wiki/wiki/PX4-Toolchain-Installation)
+* Rotation Matrix and Quaternion
+  * [Rotation of vector [2D]](https://github.com/AerialRobotics-IITK/Wiki/wiki/Rotation-of-vector-%5B2D%5D)
+  * [Rotation of vector [3D]](https://github.com/AerialRobotics-IITK/Wiki/wiki/Rotation-of-vector-%5B3D%5D)
+  * [Rotation matrix for UAV](https://github.com/AerialRobotics-IITK/Wiki/blob/master/AE321_EqMotion.pdf)
+  * [Quaternion](https://github.com/AerialRobotics-IITK/Wiki/blob/master/Quaternion%20lecture.pdf)
 * PX4
   * [Enable-manual-control-in-offboard-mode](https://github.com/AerialRobotics-IITK/Wiki/wiki/Enable-manual-control-in-offboard-mode-%5BPX4%5D)
 * How to use [aruco_ros](https://github.com/AerialRobotics-IITK/aruco_ros)
