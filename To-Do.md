@@ -1,5 +1,5 @@
 - [ ] Cascaded PID
-- [ ] System Setup 
+- [x] System Setup 
 - [ ] [System Identification](https://github.com/ethz-asl/mav_dji_ros_interface/wiki)
 - [ ] MPC Controller
 - [ ] RotorS With MPC
