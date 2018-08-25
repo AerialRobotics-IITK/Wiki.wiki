@@ -26,3 +26,16 @@ Use [Etcher](https://etcher.io/) to flash the microSD card or the eMMC with the 
 * Connect the ODROID to a router via lan.
 * Connect your PC to the same router(either wirelessly or wired)
 * Getting the IP address of your ODROID.
+  * GUI method\
+    Follow [this](https://com.odroid.com/sigong/blog/blog_list.php?bid=187).
+  * Console method\
+    Run following commands on Linux terminal after intalling **NMAP**\
+    `nmap -sn 192.168.100.0/24`\
+    `arp -a | grep 00:1e:06`\
+     The first address will be the IP address of your ODROID for the particular network.\
+     **LOGIN via SSH**\
+     Type ssh odroid@xxx.xxx.xxx.xxx ; where xxx.xxx.xxx.xxx is the IP address obtained above.\
+     It would prompt for a password; **odroid** is the default password.\
+     **Congratulations!** ODROID terminal is accessed.
+     
+
