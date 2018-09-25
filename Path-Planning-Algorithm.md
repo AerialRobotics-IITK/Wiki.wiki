@@ -86,3 +86,15 @@ In order to construct a path between the stark configuration and  an end configu
 Note that if you succeed in finding such a bridge, you can claim success since it means that you have now forged a path between the two trees. On every route of this procedure, it swaps the two trees. That way, both trees are growing towards each other at the same rate.
 
 In practice, the RRT Method is very effective at forging paths in  high-dimensional configuration spaces. Another important feature of the RRT approach is it can be used on systems that have dynamic constraints, which limit how they can move.
+
+## RRT vs RRT*
+
+![](https://imageresize.org/view/2519db1b-0de3-44bb-9c40-20be9db46888)
+
+
+
+
+
+> References
+http://paper.ijcsns.org/07_book/201610/20161004.pdf
+![](https://imageresize.org/view/2e1caa2d-9f1b-403d-9838-cf12acef7335)
