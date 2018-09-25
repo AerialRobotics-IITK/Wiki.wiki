@@ -16,11 +16,17 @@ For 2D grid 1000 X 1000 it is 10^6
 
 ### Dijkstra Algorithm
 
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/Dijkastra1.png)
+
 Start and Destination nodes along with many intermediate nodes like B,C,D are considered for path planning . Going along a path from one node to other carries a cost along with it . Our aim is to minimise this cost while going from Start to End .
 
 Computation Complexity increses quadratically with the number of nodes.
 
 ### A* Algorithm
+
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/A*1.png)
+
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/A*2.png)
 
 It introduces the idea of heuristic destination . It implies the concept that the minimum distance is encountered in the direction of destination . Although , sometimes we might be wrong due to some obstacle is encountered in between and we might need to head in the opposite direction . 
 
@@ -30,15 +36,29 @@ Some common Heuristic Functions are Euclidean distance and Manhattan Distance. W
 
 ### Configuration Space
 
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/ConfigurationSpace1.png)
+
 It is the steerable space of the robot . This figure shows the tx, ty configurations that the robot cannot attain because of the obstacle. The dimensions and shape of the configuration space obstacle are obtained by considering both the obstacle and the shape of the robot. The configuration space obstacle is defined by what's known as the Minkowski sum of the obstacle and the robot shape.  The configuration of the robot corresponds to a point in the configuration space. And the dark areas correspond to configurations that the robot cannot attain.
 
 ### Visibility Graph
 
+![](https://github.com/AerialRobotics-IITK/Wiki/blob/master/Path%20Planning%20Algorithms/Visibility1.png)
+
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/visibliity.png)
+
+![](https://github.com/AerialRobotics-IITK/Wiki/blob/master/Path%20Planning%20Algorithms/visiblilty2.png)
+
 We draw an edge between any two vertices that can be connected by a straight line that lies entirely in free space. This visibility graph algorithm is actually complete.That is, it will find a path if one exists and report failure if no path can be constructed. This could happen if the start position or end position was entirely surrounded by an obstacle. Moreover, you can prove that this visibility algorithm are actually construct the shortest possible path between the two points.
  
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/visibility2.png)
+
 The nice thing about this is that these shapes are convex, which means that the robot can safely move in a straight line between any two points in each of the cells. As we said earlier we can form a graph where the nodes are these trapezoidal regions of free space and the edges indicate which of these regions are adjacent to each other. Path planning is then carried out by finding out which cell contains the start location and which the goal.And then planning a path through the graph between these two nodes.
 
 ## Probablistic Road Map
+
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/Visibility2.png)
+
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/Probablistic.png)
 
 An alternative idea for dealing with these situations is to choose the points in the configuration space randomly instead of uniformly. In the hope that we will choose a set of configurations that capture the underlying structure of the free space.
 This illustrates the basic idea on a two dimensional configuration space. On every iteration, the system chooses a configuration in the configuration space at random, and tests whether it is in free space using the collision check function.
@@ -46,11 +66,11 @@ This illustrates the basic idea on a two dimensional configuration space. On eve
 If it is in free space, it then tries to see if it can forge routes between this new configuration and the closest existing samples in the graph. Every path that it creates is recorded as a new edge in the graph that the system is building.
 
 In this figure, the solid green lines correspond to new links that are added, while the dashed green line represents a connection that failed due to collision with the obstacle.
- 
-> Problem with Probablistic Road Map A complete path planning algorithm would find a path if one existed, and
- report failure if it didn't.
 
-With the PRM procedure, it is possible to have a situation where the algorithm would fail to find a path even when one exists. If the sampling procedure fails to generate an appropriate set of samples. For example, the situation shown in this figure where there is a path but it involves finding a route through this small passageway. In order to find this route, a sampling algorithm would have to randomly generate samples in that narrow area.
+![](https://raw.githubusercontent.com/AerialRobotics-IITK/Wiki/master/Path%20Planning%20Algorithms/Probablistic2.png)
+
+> Problem with Probablistic Road Map A complete path planning algorithm would find a path if one existed, and
+ report failure if it didn't. With the PRM procedure, it is possible to have a situation where the algorithm would fail to find a path even when one exists. If the sampling procedure fails to generate an appropriate set of samples. For example, the situation shown in this figure where there is a path but it involves finding a route through this small passageway. In order to find this route, a sampling algorithm would have to randomly generate samples in that narrow area.
 
 
 ### Rapidly Exploring Random Tree (RRT)
