@@ -5,6 +5,8 @@
 
 ### Grassfire Algorithm
 
+[[ https://github.com/AerialRobotics-IITK/Wiki/Wiki/Path Planning Algorithms/Grassfire1.png ]]
+
 The destination cell is marked as 0 and the adjacent cells are marked in the increasing number sequence till we reach the starting cell.These numbers indicate the minimum number of steps required to reach the destination cell from that current cell.
 
 Computation Complexity increases linearly with number of cells.
