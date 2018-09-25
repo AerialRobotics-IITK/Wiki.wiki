@@ -1,4 +1,4 @@
-#Algorithms for Path Planning
+# Algorithms for Path Planning
 * Grassfire Algorithm
 * Dijkstra Algorithm
 * A* Alogrithm
