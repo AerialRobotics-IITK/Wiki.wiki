@@ -3,6 +3,7 @@
 * [Setup Your Computer](https://github.com/AerialRobotics-IITK/Wiki/wiki/Setup-Your-Computer)
   * [Ubuntu Install](https://github.com/AerialRobotics-IITK/Wiki/wiki/Ubuntu_install)
   * [Basic Linux Setup](https://github.com/AerialRobotics-IITK/Wiki/wiki/Basic_Linux_setup)
+  * [Ros Install from bash](https://github.com/AerialRobotics-IITK/Wiki/wiki/ROS--install-from-bash#ros-installation-from-sh-file)
 * [Toolchain Installation](https://github.com/AerialRobotics-IITK/Wiki/wiki/PX4-Toolchain-Installation)
 * Rotation Matrix and Quaternion
   * [Rotation of vector [2D]](https://github.com/AerialRobotics-IITK/Wiki/wiki/Rotation-of-vector-%5B2D%5D)
