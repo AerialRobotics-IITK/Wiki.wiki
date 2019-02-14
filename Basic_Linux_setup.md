@@ -9,6 +9,11 @@ sudo apt-get upgrade
 ```shell
 sudo apt-get install vim #Vim is a highly configurable text editor
 sudo apt-get install git #Git is a free and open source distributed version control system
+
+sudo apt-get install openssh-server #Installing SSH 
+#SSH service should be started automatically, but if necessary can be done manually by
+sudo service ssh start 
+
 #following two tools allow a user to access multiple separate terminal sessions inside a single terminal window
 sudo apt-get install terminator
 #or
