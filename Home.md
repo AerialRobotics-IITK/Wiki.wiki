@@ -1,4 +1,4 @@
-This version of Wiki is deprecated, please visit: [gitbook](https://aerial-robotics-iitk.gitbook.io/wiki/)
+# **This version of Wiki is deprecated, please visit: [gitbook](https://aerial-robotics-iitk.gitbook.io/wiki/)**
 
 Welcome to the Aerial Robotics Wiki!
 
